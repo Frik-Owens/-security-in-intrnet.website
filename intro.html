@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeSocial | Обучение</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="flex flex-col min-h-screen relative selection:bg-indigo-500 selection:text-white">
+    <div class="bg-grid-pattern"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <header class="glass-header sticky top-0 z-50 transition-all duration-300" id="main-header">
+        <div class="container mx-auto px-4 py-3 md:py-4">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="text-2xl font-bold font-heading flex items-center cursor-pointer text-slate-800 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-500 to-blue-600 flex items-center justify-center text-white mr-3 shadow-lg shadow-indigo-200 group-hover:shadow-indigo-400 group-hover:scale-105 transition-all duration-300 relative overflow-hidden">
+                        <div class="absolute inset-0 bg-white/20 transform -skew-x-12 -translate-x-full group-hover:animate-[shine_1s_ease-in-out]"></div>
+                        <i class="fas fa-shield-check"></i>
+                    </div>
+                    SafeSocial
+                </a>
+                <button id="mobile-menu-btn" class="md:hidden text-slate-600 hover:text-indigo-600 focus:outline-none transition-colors" onclick="toggleMobileMenu()">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+                <nav class="hidden md:flex items-center space-x-1 lg:space-x-2">
+                    <a href="index.html" class="nav-btn px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-indigo-600 hover:bg-indigo-50 transition-all">Главная</a>
+                    <a href="intro.html" class="nav-btn px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-indigo-600 hover:bg-indigo-50 transition-all">Обучение</a>
+                    <div class="relative group">
+                        <button class="px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-indigo-600 hover:bg-indigo-50 transition-all flex items-center">
+                            Платформы <i class="fas fa-chevron-down ml-1.5 text-[10px] opacity-70 group-hover:rotate-180 transition-transform duration-300"></i>
+                        </button>
+                        <div class="absolute left-0 mt-2 w-56 glass-card rounded-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-4 group-hover:translate-y-0 overflow-hidden">
+                            <div class="p-2">
+                                <a href="tg-privacy.html" class="w-full text-left block px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-blue-50/80 hover:text-blue-600 transition flex items-center group/btn">
+                                    <i class="fab fa-telegram text-blue-500 w-6 text-lg group-hover/btn:scale-110 transition-transform"></i> Telegram
+                                </a>
+                                <a href="vk-privacy.html" class="w-full text-left block px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-blue-50/80 hover:text-blue-600 transition flex items-center mt-1 group/btn">
+                                    <i class="fab fa-vk text-blue-600 w-6 text-lg group-hover/btn:scale-110 transition-transform"></i> ВКонтакте
+                                </a>
+                                <a href="wa-privacy.html" class="w-full text-left block px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-green-50/80 hover:text-green-600 transition flex items-center mt-1 group/btn">
+                                    <i class="fab fa-whatsapp text-green-500 w-6 text-lg group-hover/btn:scale-110 transition-transform"></i> WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="infographics.html" class="nav-btn px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-indigo-600 hover:bg-indigo-50 transition-all">Инфографика</a>
+                    <a href="checklists.html" class="ml-2 bg-slate-900 hover:bg-indigo-600 text-white px-5 py-2.5 rounded-xl transition-all duration-300 text-sm font-bold shadow-lg shadow-slate-200/50 hover:shadow-indigo-300/50 flex items-center hover:-translate-y-0.5">
+                        <i class="fas fa-list-check mr-2"></i> Чек-листы
+                    </a>
+                </nav>
+            </div>
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pt-4 border-t border-slate-200/50 pb-2">
+                <a href="index.html" class="w-full text-left block py-3 px-4 rounded-xl hover:bg-slate-100 font-medium text-slate-700">Главная</a>
+                <a href="intro.html" class="w-full text-left block py-3 px-4 rounded-xl hover:bg-slate-100 font-medium text-slate-700 mt-1">Обучение</a>
+                <div class="py-2 px-4 mt-3 font-bold text-xs uppercase tracking-wider text-indigo-400">Платформы</div>
+                <div class="grid grid-cols-1 gap-1 px-2">
+                    <a href="tg-privacy.html" class="w-full text-left block py-3 px-4 rounded-xl hover:bg-blue-50 text-slate-700 font-medium flex items-center"><i class="fab fa-telegram text-blue-500 mr-3 text-xl"></i> Telegram</a>
+                    <a href="vk-privacy.html" class="w-full text-left block py-3 px-4 rounded-xl hover:bg-blue-50 text-slate-700 font-medium flex items-center"><i class="fab fa-vk text-blue-600 mr-3 text-xl"></i> ВКонтакте</a>
+                    <a href="wa-privacy.html" class="w-full text-left block py-3 px-4 rounded-xl hover:bg-green-50 text-slate-700 font-medium flex items-center"><i class="fab fa-whatsapp text-green-500 mr-3 text-xl"></i> WhatsApp</a>
+                </div>
+                <a href="infographics.html" class="w-full text-left block py-3 px-4 mt-3 rounded-xl hover:bg-slate-100 font-medium text-slate-700">Инфографика</a>
+                <a href="tg-privacy.html" class="w-full mt-4 bg-gradient-to-r from-indigo-600 to-blue-600 text-white block py-4 px-4 rounded-xl font-bold text-center shadow-lg shadow-indigo-200">Перейти к настройке</a>
+            </div>
+        </div>
+    </header>
+
+        <main class="flex-grow container mx-auto px-4 py-10 md:py-16 relative z-10">
+        <section class="page-content">
+            <div class="text-center max-w-4xl mx-auto mb-20 pt-4 md:pt-10 reveal">
+                <div class="inline-flex items-center px-5 py-2 rounded-full glass-card border-indigo-100/50 text-indigo-700 font-semibold text-sm mb-8 shadow-sm backdrop-blur-md">
+                    <span class="relative flex h-3 w-3 mr-3">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-3 w-3 bg-indigo-500"></span>
+                    </span>
+                    Обучающий курс по защите аккаунтов
+                </div>
+                <h1 class="text-5xl md:text-6xl font-extrabold font-heading text-slate-900 mb-6 leading-tight tracking-tight">
+                    Научитесь защищать <br class="hidden md:block" /> свои социальные профили
+                </h1>
+                <p class="text-lg md:text-xl text-slate-600 mb-10 max-w-2xl mx-auto leading-relaxed font-medium">
+                    Практические шаги, которые помогут вам быстро настроить приватность и защиту для Telegram, VK и WhatsApp.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-5">
+                    <a href="tg-privacy.html" class="group relative w-full sm:w-auto bg-slate-900 hover:bg-slate-800 text-white font-bold py-4 px-10 rounded-2xl overflow-hidden shadow-2xl shadow-slate-300/50 transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="absolute inset-0 w-full h-full bg-gradient-to-r from-indigo-600 to-blue-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                        <span class="relative z-10 flex items-center justify-center">Перейти к настройке <i class="fas fa-arrow-right ml-3 group-hover:translate-x-1 transition-transform"></i></span>
+                    </a>
+                    <a href="infographics.html" class="w-full sm:w-auto glass-card hover:bg-white/90 text-slate-800 font-bold py-4 px-10 rounded-2xl transition-all duration-300 transform hover:-translate-y-1">
+                        Смотреть инфографику
+                    </a>
+                </div>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8 mb-20 max-w-6xl mx-auto">
+                <div class="glass-card rounded-[2rem] p-8 shadow-xl border border-slate-200/70 bg-white/75">
+                    <h2 class="text-2xl font-bold font-heading text-slate-900 mb-4">Шаг 1: Оценка</h2>
+                    <p class="text-slate-600 leading-relaxed mb-6">Начните с проверки текущих настроек приватности. Понять, что уже закрыто, а что ещё доступно посторонним — самый важный первый шаг.</p>
+                    <ul class="space-y-3 text-slate-600 font-medium">
+                        <li>• Кто видит ваш номер телефона</li>
+                        <li>• Кто может найти вас по номеру</li>
+                        <li>• Видимость профиля и фото</li>
+                    </ul>
+                </div>
+                <div class="glass-card rounded-[2rem] p-8 shadow-xl border border-slate-200/70 bg-white/75">
+                    <h2 class="text-2xl font-bold font-heading text-slate-900 mb-4">Шаг 2: Настройка</h2>
+                    <p class="text-slate-600 leading-relaxed mb-6">Настройте приватность по шагам для каждой платформы. То, что вы сделаете сейчас, серьёзно усложнит работу злоумышленников.</p>
+                    <ul class="space-y-3 text-slate-600 font-medium">
+                        <li>• Скрывайте номер</li>
+                        <li>• Ограничивайте группы и профиль</li>
+                        <li>• Включайте PIN, облачный пароль и VK ID</li>
+                    </ul>
+                </div>
+                <div class="glass-card rounded-[2rem] p-8 shadow-xl border border-slate-200/70 bg-white/75">
+                    <h2 class="text-2xl font-bold font-heading text-slate-900 mb-4">Шаг 3: Поддержка</h2>
+                    <p class="text-slate-600 leading-relaxed mb-6">Регулярно проверяйте защиту и храните резервные данные. Это позволяет быстро восстановить контроль в случае утечки.</p>
+                    <ul class="space-y-3 text-slate-600 font-medium">
+                        <li>• Активные устройства и сессии</li>
+                        <li>• Резервные коды и почту</li>
+                        <li>• Обновление паролей</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8 mb-20 max-w-6xl mx-auto">
+                <a href="tg-privacy.html" class="group block rounded-[2rem] p-8 bg-gradient-to-br from-[#eff6ff] to-[#f0f9ff] border border-blue-100 shadow-sm hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="text-3xl text-[#0088cc] bg-white rounded-2xl w-14 h-14 flex items-center justify-center shadow-sm">
+                            <i class="fab fa-telegram-plane"></i>
+                        </div>
+                        <span class="text-lg font-bold text-slate-900">Telegram</span>
+                    </div>
+                    <p class="text-slate-600 leading-relaxed">Перейдите к шагам по скрытию номера и настройке облачного пароля.</p>
+                </a>
+                <a href="vk-privacy.html" class="group block rounded-[2rem] p-8 bg-gradient-to-br from-[#eff6ff] to-[#eef2ff] border border-blue-100 shadow-sm hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="text-3xl text-[#0077ff] bg-white rounded-2xl w-14 h-14 flex items-center justify-center shadow-sm">
+                            <i class="fab fa-vk"></i>
+                        </div>
+                        <span class="text-lg font-bold text-slate-900">VK</span>
+                    </div>
+                    <p class="text-slate-600 leading-relaxed">Узнайте, как сделать профиль закрытым и подключить VK ID для надёжного входа.</p>
+                </a>
+                <a href="wa-privacy.html" class="group block rounded-[2rem] p-8 bg-gradient-to-br from-[#effaf0] to-[#ecfdf5] border border-emerald-100 shadow-sm hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="text-3xl text-[#25d366] bg-white rounded-2xl w-14 h-14 flex items-center justify-center shadow-sm">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <span class="text-lg font-bold text-slate-900">WhatsApp</span>
+                    </div>
+                    <p class="text-slate-600 leading-relaxed">Научитесь ограничивать видимость фото и группы, а также включать PIN.</p>
+                </a>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
